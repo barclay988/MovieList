@@ -1,4 +1,4 @@
-const API_KEY = "bd3032f3cc70d51a2e667409a445f6ec";
+const API_KEY = "";
 const BASE_URL  = "https://api.themoviedb.org/3";
 
 
